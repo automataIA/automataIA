@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="171.01" viewBox="837 1000.91 388 171.01" role="img" aria-label="dashboard-studio-rs ↗Client-side interactive dashboards with drag-and-drop layout.Rust · WASM · UI">
+<rect x="843" y="1006.92" width="382" height="1" fill="#d1d9e0"/>
+<rect x="1224" y="1006.92" width="1" height="165" fill="#d1d9e0"/>
+<rect x="843" y="1170.92" width="382" height="1" fill="#d1d9e0"/>
+<rect x="843" y="1006.92" width="1" height="165" fill="#d1d9e0"/>
+<text x="466" y="1065.92" fill="#59636e" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">Level-of-detail visualization for large datasets.</text>
+<text x="860" y="1037.92" fill="#1f2328" font-family="ui-monospace, monospace" font-size="15px" font-weight="800" font-style="normal" xml:space="preserve">dashboard-studio-rs ↗</text>
+<text x="860" y="1065.92" fill="#59636e" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">Client-side interactive dashboards with drag-and-drop</text>
+<text x="860" y="1086.06" fill="#59636e" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">layout.</text>
+<text x="860" y="1150.12" fill="#59636e" font-family="ui-monospace, monospace" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Rust · WASM · UI</text>
+</svg>

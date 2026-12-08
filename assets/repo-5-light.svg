@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="394" height="171.01" viewBox="443 1000.91 394 171.01" role="img" aria-label="lodviz-rs ↗Level-of-detail visualization for large datasets.Rust · WASM · Data viz">
+<rect x="449" y="1006.92" width="382" height="1" fill="#d1d9e0"/>
+<rect x="830" y="1006.92" width="1" height="165" fill="#d1d9e0"/>
+<rect x="449" y="1170.92" width="382" height="1" fill="#d1d9e0"/>
+<rect x="449" y="1006.92" width="1" height="165" fill="#d1d9e0"/>
+<text x="72" y="1037.92" fill="#1f2328" font-family="ui-monospace, monospace" font-size="15px" font-weight="800" font-style="normal" xml:space="preserve">wasm-knowledge-chatbot-rs ↗</text>
+<text x="72" y="1065.92" fill="#59636e" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">Local AI chat in the browser, without a backend</text>
+<text x="466" y="1037.92" fill="#1f2328" font-family="ui-monospace, monospace" font-size="15px" font-weight="800" font-style="normal" xml:space="preserve">lodviz-rs ↗</text>
+<text x="466" y="1065.92" fill="#59636e" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">Level-of-detail visualization for large datasets.</text>
+<text x="466" y="1150.12" fill="#59636e" font-family="ui-monospace, monospace" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Rust · WASM · Data viz</text>
+</svg>

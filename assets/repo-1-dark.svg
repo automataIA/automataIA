@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="170.99" viewBox="55 829.92 388 170.99" role="img" aria-label="graphrag-rs ↗Knowledge-graph retrieval and natural-language querying implemented in Rust.Rust · GraphRAG">
+<rect x="55" y="829.92" width="382" height="1" fill="#3d444d"/>
+<rect x="436" y="829.92" width="1" height="165" fill="#3d444d"/>
+<rect x="55" y="993.92" width="382" height="1" fill="#3d444d"/>
+<rect x="55" y="829.92" width="1" height="165" fill="#3d444d"/>
+<text x="72" y="860.92" fill="#f0f6fc" font-family="ui-monospace, monospace" font-size="15px" font-weight="800" font-style="normal" xml:space="preserve">graphrag-rs ↗</text>
+<text x="72" y="888.92" fill="#9198a1" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">Knowledge-graph retrieval and natural-language</text>
+<text x="72" y="909.06" fill="#9198a1" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif" font-size="13px" font-weight="400" font-style="normal" xml:space="preserve">querying implemented in Rust.</text>
+<text x="72" y="973.12" fill="#9198a1" font-family="ui-monospace, monospace" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Rust · GraphRAG</text>
+</svg>
